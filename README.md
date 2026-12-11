@@ -1,4 +1,4 @@
-# PPL
+# Placing Platform Limited
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -68,16 +68,14 @@ PPL (Placing Platform Limited) is the London Market's not-for-profit electronic 
 
 **Areas:** Insurance · United Kingdom · London Market · Lloyd's of London · Reinsurance · Commercial Insurance · Brokerage · Underwriting · Placement · Market Infrastructure · ACORD · Electronic Placing
 
-## PPL on APIs.io
+## Placing Platform Limited on APIs.io
 
-Everything profiled for PPL is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/ppl-london-market/](https://apis.io/providers/ppl-london-market/)** — or go straight to one of the APIs or properties below.
+Everything profiled for Placing Platform Limited is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/ppl-london-market/](https://apis.io/providers/ppl-london-market/)** — or go straight to one of the APIs or properties below.
 
 ### APIs (13)
 
 - [PPL Contract API](https://apis.io/apis/ppl-london-market/ppl-london-market-contract-api/) — Enables the creation and management of Contract structured data.
 - [PPL Document API](https://apis.io/apis/ppl-london-market/ppl-london-market-document-api/) — The document API from PPL — 6 operation(s) for document.
-- [PPL Health API](https://apis.io/apis/ppl-london-market/ppl-london-market-health-api/) — The health API from PPL — 1 operation(s) for health.
-- [PPL Negotiation API](https://apis.io/apis/ppl-london-market/ppl-london-market-negotiation-api/) — Enables the creation and management of the flow of negotiations from a Broker to an Underwriter. Negotiations shown will be those which (1) have been…
 - [PPL Notification API](https://apis.io/apis/ppl-london-market/ppl-london-market-notification-api/) — The notification API from PPL — 3 operation(s) for notification.
 - [PPL Organisation API](https://apis.io/apis/ppl-london-market/ppl-london-market-organisation-api/) — The organisation API from PPL — 5 operation(s) for organisation.
 - [PPL Participation API](https://apis.io/apis/ppl-london-market/ppl-london-market-participation-api/) — Enables the creation, management and processing of Open Market Underwriters and Facility Panel Underwriters that are willing to participate in the…
@@ -86,7 +84,9 @@ Everything profiled for PPL is published on APIs.io rather than in this reposito
 - [PPL Section API](https://apis.io/apis/ppl-london-market/ppl-london-market-section-api/) — Enables the creation and management of Contract sections, as structured data. Each Section represents of a specific partition of the overall risk to be…
 - [PPL Submission API](https://apis.io/apis/ppl-london-market/ppl-london-market-submission-api/) — Enables the retrieval of Submissions for Underwriters.
 - [PPL Transaction API](https://apis.io/apis/ppl-london-market/ppl-london-market-transaction-api/) — The transaction API from PPL — 2 operation(s) for transaction.
-- [PPL Version API](https://apis.io/apis/ppl-london-market/ppl-london-market-version-api/) — The version API from PPL — 1 operation(s) for version.
+- [Placing Platform Limited Health API](https://apis.io/apis/ppl-london-market/ppl-london-market-health-api/) — The Health API from Placing Platform Limited, for health.
+- [Placing Platform Limited Negotiation API](https://apis.io/apis/ppl-london-market/ppl-london-market-negotiation-api/) — Enables the creation and management of the flow of negotiations from a Broker to an Underwriter. Negotiations shown will be those which (1) have been…
+- [Placing Platform Limited Version API](https://apis.io/apis/ppl-london-market/ppl-london-market-version-api/) — The Version API from Placing Platform Limited, for version.
 
 ### Published properties
 
@@ -102,7 +102,44 @@ Model Context Protocol servers that expose the API to agents.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Ppl London Market Agentic Access](https://apis.io/agentic-access/ppl-london-market/ppl-london-market-agentic-access/)
+- [Placing Platform Limited Agentic Access](https://apis.io/agentic-access/ppl-london-market/ppl-london-market-agentic-access/)
+
+#### JSON Schema (50)
+
+The data models the API reads and writes.
+
+- [contract_assignroles](https://apis.io/schemas/ppl-london-market/ppl-london-market-contract-assignroles/)
+- [contract_assignroles_output](https://apis.io/schemas/ppl-london-market/ppl-london-market-contract-assignroles-output/)
+- [contract_getbyid](https://apis.io/schemas/ppl-london-market/ppl-london-market-contract-getbyid/)
+- [contract_post](https://apis.io/schemas/ppl-london-market/ppl-london-market-contract-post/)
+- [contract_put](https://apis.io/schemas/ppl-london-market/ppl-london-market-contract-put/)
+- [document_delete_response](https://apis.io/schemas/ppl-london-market/ppl-london-market-document-delete-response/)
+- [document_get](https://apis.io/schemas/ppl-london-market/ppl-london-market-document-get/)
+- [document_post_FileString](https://apis.io/schemas/ppl-london-market/ppl-london-market-document-post-file-string/)
+- [document_post_response](https://apis.io/schemas/ppl-london-market/ppl-london-market-document-post-response/)
+- [document_post_securitydownload](https://apis.io/schemas/ppl-london-market/ppl-london-market-document-post-securitydownload/)
+- [document_post_securitydownload_output](https://apis.io/schemas/ppl-london-market/ppl-london-market-document-post-securitydownload-output/)
+- [health](https://apis.io/schemas/ppl-london-market/ppl-london-market-health/)
+- [notification_markallasread](https://apis.io/schemas/ppl-london-market/ppl-london-market-notification-markallasread/)
+- [organisation_broker](https://apis.io/schemas/ppl-london-market/ppl-london-market-organisation-broker/)
+- [organisation_carrier](https://apis.io/schemas/ppl-london-market/ppl-london-market-organisation-carrier/)
+- [participation_getbyid](https://apis.io/schemas/ppl-london-market/ppl-london-market-participation-getbyid/)
+- [participation_post](https://apis.io/schemas/ppl-london-market/ppl-london-market-participation-post/)
+- [participation_put](https://apis.io/schemas/ppl-london-market/ppl-london-market-participation-put/)
+- [placement_getbyid](https://apis.io/schemas/ppl-london-market/ppl-london-market-placement-getbyid/)
+- [placement_negotiation_getbyid](https://apis.io/schemas/ppl-london-market/ppl-london-market-placement-negotiation-getbyid/)
+- [placement_negotiation_post](https://apis.io/schemas/ppl-london-market/ppl-london-market-placement-negotiation-post/)
+- [placement_negotiation_put](https://apis.io/schemas/ppl-london-market/ppl-london-market-placement-negotiation-put/)
+- [placement_post](https://apis.io/schemas/ppl-london-market/ppl-london-market-placement-post/)
+- [placement_put](https://apis.io/schemas/ppl-london-market/ppl-london-market-placement-put/)
+- [programme_getbyid](https://apis.io/schemas/ppl-london-market/ppl-london-market-programme-getbyid/)
+- …and 25 more published on APIs.io
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Ppl London Market Context](https://apis.io/jsonld/ppl-london-market/ppl-london-market-context/)
 
 #### Collections (5)
 
@@ -118,24 +155,30 @@ Postman and Open Collection request collections.
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
-- [Ppl London Market Documents Overlay](https://apis.io/overlays/ppl-london-market/ppl-london-market-documents-overlay/)
-- [Ppl London Market Events Overlay](https://apis.io/overlays/ppl-london-market/ppl-london-market-events-overlay/)
-- [Ppl London Market Organisations Overlay](https://apis.io/overlays/ppl-london-market/ppl-london-market-organisations-overlay/)
-- [Ppl London Market Placements Overlay](https://apis.io/overlays/ppl-london-market/ppl-london-market-placements-overlay/)
-- [Ppl London Market Submissions Overlay](https://apis.io/overlays/ppl-london-market/ppl-london-market-submissions-overlay/)
+- [Placing Platform Limited Documents Overlay](https://apis.io/overlays/ppl-london-market/ppl-london-market-documents-overlay/)
+- [Placing Platform Limited Events Overlay](https://apis.io/overlays/ppl-london-market/ppl-london-market-events-overlay/)
+- [Placing Platform Limited Organisations Overlay](https://apis.io/overlays/ppl-london-market/ppl-london-market-organisations-overlay/)
+- [Placing Platform Limited Placements Overlay](https://apis.io/overlays/ppl-london-market/ppl-london-market-placements-overlay/)
+- [Placing Platform Limited Submissions Overlay](https://apis.io/overlays/ppl-london-market/ppl-london-market-submissions-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Placing Platform Limited API Rules](https://apis.io/rules/ppl-london-market/ppl-london-market-rules/)
 
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Ppl London Market Authentication](https://apis.io/security/ppl-london-market/ppl-london-market-authentication/)
-- [Ppl London Market Domain Security](https://apis.io/security/ppl-london-market/ppl-london-market-domain-security/)
+- [Placing Platform Limited Authentication](https://apis.io/security/ppl-london-market/ppl-london-market-authentication/)
+- [Placing Platform Limited Domain Security](https://apis.io/security/ppl-london-market/ppl-london-market-domain-security/)
 
 #### OAuth scopes (1)
 
 The permissions the API asks for.
 
-- [Ppl London Market Scopes](https://apis.io/scopes/ppl-london-market/ppl-london-market-scopes/)
+- [Placing Platform Limited Scopes](https://apis.io/scopes/ppl-london-market/ppl-london-market-scopes/)
 
 ## Where to find this API
 
@@ -153,18 +196,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 45.3** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 48.6** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 78.6 |
-| Contract quality | 48.9 |
-| Contract governance | 4.5 |
-| Operational transparency | 5.3 |
+| Contract quality | 54.0 |
+| Contract governance | 18.2 |
+| Operational transparency | 4.8 |
 | Developer ergonomics | 70.8 |
-| Access clarity | 34.2 |
+| Access clarity | 40.4 |
 
-**Agent readiness 29.0** — agent-ready
+**Agent readiness 30.9** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -175,7 +218,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | documented (partial credit) |
 | Error Semantics | verified |
-| OpenAPI Examples | partial |
+| OpenAPI Examples | verified |
 | Rate Limit Signal | — |
 | Event Surface Described | — |
 | Agent Skills | derived (partial credit) |
@@ -189,8 +232,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | — |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 41.2** — Insurance
+**Regulatory alignment 36.0** — Insurance
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/ppl-london-market/](https://apis.io/providers/ppl-london-market/).
 
@@ -198,7 +246,7 @@ The rubric is published at [github.com/api-evangelist/kin-score](https://github.
 
 API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
 
-The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for PPL: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Placing Platform Limited: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
 
 ## Open an issue
 
