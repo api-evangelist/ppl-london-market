@@ -184,7 +184,7 @@ The permissions the API asks for.
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://placingplatformlimited.com/)
+- [Website](https://www.ppl-london.com/)
 - [Documentation](https://developer.pplnextgen.com/Get-Started)
 - [Getting started](https://developer.pplnextgen.com/Get-Started)
 - [API reference](https://developer.pplnextgen.com/Explore-Innovate)
